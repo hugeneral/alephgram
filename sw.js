@@ -2,7 +2,6 @@ const CACHE_NAME = 'alephgram-v1';
 const ASSETS = [
   './',
   'index.html',
-  'index.tsx',
   'manifest.json'
 ];
 

@@ -1,5 +1,0 @@
-{
-  "name": "AlephGram",
-  "description": "A powerful client-side Hebrew anagram solver with dictionary support and AI-powered fallback.",
-  "requestFramePermissions": []
-}
